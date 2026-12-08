@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kávéautomata</title>
+
+    <style>
+        body{
+            background-color:#1f1f1f;
+            font-family:Arial, sans-serif;
+            color:white;
+            text-align:center;
+        }
+
+        .automata{
+            width:400px;
+            margin:30px auto;
+            background-color:#555;
+            padding:20px;
+            border-radius:15px;
+        }
+
+        .kijelzo{
+            background-color:black;
+            color:lime;
+            padding:15px;
+            border-radius:10px;
+            margin-bottom:15px;
+        }
+
+        input{
+            width:90%;
+            padding:10px;
+            margin:8px;
+        }
+
+        button{
+            padding:10px 20px;
+            background-color:brown;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+
+        #kiado{
+            margin-top:15px;
+            background-color:#222;
+            padding:15px;
+            border-radius:10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>☕ Kávéautomata</h1>
+
+    <div class="automata">
+
+        <div class="kijelzo">
+            <p>K1 = Espresso (450 Ft)</p>
+            <p>K2 = Cappuccino (650 Ft)</p>
+            <p>T1 = Zöld tea (400 Ft)</p>
+        </div>
+
+        <input type="text" id="kod" placeholder="K1 / K2 / T1">
+
+        <br>
+
+        <input type="number" id="penz" placeholder="Bedobott összeg">
+
+        <br><br>
+
+        <button onclick="kaveKeres()">Kávé kiadása</button>
+
+        <div id="kiado">
+            Várja a rendelést...
+        </div>
+
+    </div>
+
+    <script src="kv_automata.js"></script>
+
+</body>
+</html>
